@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xlsx-to-access"
+version = "0.4.0"
+description = "Local Windows XLSX to ACCDB snapshot converter"
+requires-python = ">=3.11"
+dependencies = ["openpyxl>=3.1.5,<4", "pywin32>=308; sys_platform == 'win32'"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+
+[project.scripts]
+xlsx-to-access = "xlsx_to_access.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

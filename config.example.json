@@ -1,0 +1,8 @@
+{
+  "input_dir": "data/incoming",
+  "output_dir": "data/access",
+  "log_dir": "logs",
+  "recursive": true,
+  "include_hidden": false,
+  "settle_seconds": 30
+}
